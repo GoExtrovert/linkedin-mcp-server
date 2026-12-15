@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.goextrovert/linkedin-mcp",
+  "title": "GoExtrovert LinkedIn MCP",
+  "description": "Manage LinkedIn prospecting, campaigns, comments, and DMs from your AI assistant via GoExtrovert.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.goextrovert.com/ai-agents/linkedin-mcp-server",
+  "repository": {
+    "url": "https://github.com/goextrovert/linkedin-mcp-server",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://www.goextrovert.com/favicon/icon-maskable-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.goextrovert.com"
+    }
+  ]
+}

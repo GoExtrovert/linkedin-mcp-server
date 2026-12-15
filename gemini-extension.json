@@ -1,0 +1,11 @@
+{
+  "name": "goextrovert",
+  "version": "1.0.0",
+  "description": "LinkedIn outreach for B2B sales: find prospects, review comment and DM drafts, and run GoExtrovert campaigns from Gemini CLI.",
+  "mcpServers": {
+    "goextrovert": {
+      "type": "http",
+      "url": "https://mcp.goextrovert.com"
+    }
+  }
+}

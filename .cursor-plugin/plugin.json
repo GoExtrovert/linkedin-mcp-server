@@ -1,0 +1,16 @@
+{
+  "name": "goextrovert",
+  "displayName": "GoExtrovert",
+  "version": "1.0.0",
+  "description": "LinkedIn outreach for B2B sales: find prospects, review comment and DM drafts in your voice, and run GoExtrovert campaigns from your agent. Connects to the hosted GoExtrovert MCP server with OAuth sign-in.",
+  "author": {
+    "name": "GoExtrovert",
+    "url": "https://www.goextrovert.com"
+  },
+  "homepage": "https://www.goextrovert.com/ai-agents/linkedin-mcp-server",
+  "repository": "https://github.com/goextrovert/linkedin-mcp-server",
+  "license": "MIT",
+  "keywords": ["linkedin", "sales", "prospecting", "outreach", "b2b", "crm", "mcp"],
+  "logo": "assets/logo.png",
+  "mcpServers": "./mcp.json"
+}

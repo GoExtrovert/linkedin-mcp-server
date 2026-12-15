@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "goextrovert": {
+      "type": "http",
+      "url": "https://mcp.goextrovert.com"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "goextrovert",
+  "owner": {
+    "name": "GoExtrovert",
+    "url": "https://www.goextrovert.com"
+  },
+  "metadata": {
+    "description": "GoExtrovert plugins for Claude Code"
+  },
+  "plugins": [
+    {
+      "name": "goextrovert",
+      "source": "./",
+      "description": "LinkedIn outreach for B2B sales: find prospects, review comment and DM drafts, run GoExtrovert campaigns."
+    }
+  ]
+}
