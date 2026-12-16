@@ -1,6 +1,6 @@
 # GoExtrovert for Antigravity
 
-Run your LinkedIn outreach from Antigravity. Ask the agent to find potential customers, comment on their posts in your voice, answer DMs and publish posts. GoExtrovert does the LinkedIn work from its own cloud connection, so nothing clicks around in your browser.
+Run your LinkedIn outreach from Antigravity. Ask the agent to find potential customers, comment on their posts in your voice, answer DMs and publish posts.
 
 ## What you can ask for
 
@@ -25,12 +25,6 @@ Find heads of sales at US SaaS companies with 50-200 employees and show me a pre
 ```text
 Draft replies to my unanswered LinkedIn DMs in my voice
 ```
-
-## Your LinkedIn account stays safe
-
-- Antigravity never gets your LinkedIn password or browser cookies.
-- Actions go out one at a time from an isolated cloud session, inside your daily limits and working hours.
-- Campaigns keep working in the cloud when your laptop is closed.
 
 ## Get started
 

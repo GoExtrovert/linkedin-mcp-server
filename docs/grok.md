@@ -1,6 +1,6 @@
 # Connect GoExtrovert to Grok Bot
 
-Connect Grok Bot to your LinkedIn outreach workspace through the [GoExtrovert Grok Bot LinkedIn integration](https://www.goextrovert.com/ai-agents/grok-bot-linkedin). GoExtrovert runs your campaigns, comment pacing, and DM queue from an isolated cloud session while you steer them from Grok Bot.
+Connect Grok Bot to your LinkedIn outreach workspace through the [GoExtrovert Grok Bot LinkedIn integration](https://www.goextrovert.com/ai-agents/grok-bot-linkedin). GoExtrovert runs your campaigns, comments, and DM queue while you steer them from Grok Bot.
 
 - **Server URL:** `https://mcp.goextrovert.com`
 - **Transport:** Streamable HTTP

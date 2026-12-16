@@ -2,7 +2,7 @@
 
 Connect Claude, ChatGPT, Cursor, Codex, Gemini, Grok Bot, or any MCP client to [GoExtrovert's LinkedIn MCP server](https://www.goextrovert.com/ai-agents/linkedin-mcp-server) to find B2B prospects, manage outreach campaigns, review comment drafts, and reply to DMs in plain language.
 
-GoExtrovert runs your warm LinkedIn outreach in the cloud on an isolated, paced session. Your AI assistant connects to GoExtrovert over MCP (`https://mcp.goextrovert.com`) so you can search B2B buyers, review comment drafts, answer DMs, and control campaigns without browser extensions or local scripts clicking inside LinkedIn.
+Your AI assistant connects to GoExtrovert over MCP (`https://mcp.goextrovert.com`) so you can search B2B buyers, review comment drafts, answer DMs, and control campaigns in plain language.
 
 This repository contains setup guides, configuration examples, and manifests for GoExtrovert's hosted remote MCP server. No local server installation or API key is required.
 
@@ -76,8 +76,6 @@ Check my GoExtrovert connection. Look at my account, tell me in a few lines what
 - **Read profiles and recent activity:** Inspect LinkedIn profiles, recent posts, and recent comments for connected accounts or any public LinkedIn profile URL.
 - **Review and approve comments:** List pending comment drafts across all active campaigns, edit or rewrite drafts in your saved voice, choose comment, reaction, or both, and approve individual drafts or top matches from your feed.
 - **Handle LinkedIn DMs:** List conversations, read threads, draft or refine replies in your voice, and queue or send messages.
-
-GoExtrovert runs actions inside your account's daily limits, working hours, permissions, and credit balance. Your AI assistant never receives your LinkedIn password or browser cookies, and MCP tools cannot change billing or add or remove teammates.
 
 ## Example prompts
 
