@@ -66,7 +66,8 @@ Check my GoExtrovert connection. Look at my account, tell me in a few lines what
 | Grok Bot | [docs/grok.md](./docs/grok.md) | [Grok Bot + LinkedIn](https://www.goextrovert.com/ai-agents/grok-bot-linkedin) |
 | Meta Muse | [Help Center](https://docs.goextrovert.com/en/articles/15465125-connect-goextrovert-to-an-ai-assistant-mcp) | [Meta Muse + LinkedIn](https://www.goextrovert.com/ai-agents/muse-linkedin) |
 | OpenAI Dots | [Help Center](https://docs.goextrovert.com/en/articles/15465125-connect-goextrovert-to-an-ai-assistant-mcp) | [OpenAI Dots + LinkedIn](https://www.goextrovert.com/ai-agents/dots-linkedin) |
-| Any remote MCP client (Perplexity, Antigravity, GitHub Copilot, OpenCode, Kimi Code, Mistral Vibe, Muse Code) | [Help Center](https://docs.goextrovert.com/en/articles/15465125-connect-goextrovert-to-an-ai-assistant-mcp) | [LinkedIn MCP Server](https://www.goextrovert.com/ai-agents/linkedin-mcp-server) |
+| Antigravity (App, CLI, IDE) | [antigravity/README.md](./antigravity/README.md) | [LinkedIn MCP Server](https://www.goextrovert.com/ai-agents/linkedin-mcp-server) |
+| Any remote MCP client (Perplexity, GitHub Copilot, OpenCode, Kimi Code, Mistral Vibe, Muse Code) | [Help Center](https://docs.goextrovert.com/en/articles/15465125-connect-goextrovert-to-an-ai-assistant-mcp) | [LinkedIn MCP Server](https://www.goextrovert.com/ai-agents/linkedin-mcp-server) |
 
 ## What you can do
 

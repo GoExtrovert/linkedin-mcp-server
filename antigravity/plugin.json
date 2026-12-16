@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "goextrovert",
+  "displayName": "GoExtrovert",
+  "version": "1.0.0",
+  "description": "Run LinkedIn outreach from Antigravity: find potential customers, comment on their posts in your voice, answer DMs and publish posts.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "What's waiting for me in GoExtrovert today?",
+    "Find heads of sales at US SaaS companies with 50-200 employees and show me a preview",
+    "Draft replies to my unanswered LinkedIn DMs in my voice"
+  ],
+  "author": {
+    "name": "GoExtrovert",
+    "url": "https://www.goextrovert.com"
+  },
+  "homepage": "https://www.goextrovert.com/ai-agents/linkedin-mcp-server",
+  "repository": "https://github.com/GoExtrovert/linkedin-mcp-server",
+  "license": "MIT",
+  "keywords": [
+    "linkedin",
+    "linkedin-mcp",
+    "sales",
+    "prospecting",
+    "outreach",
+    "b2b",
+    "crm",
+    "mcp"
+  ]
+}
