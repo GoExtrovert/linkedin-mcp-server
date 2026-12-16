@@ -1,0 +1,34 @@
+{
+  "name": "goextrovert",
+  "displayName": "GoExtrovert",
+  "version": "1.0.0",
+  "description": "LinkedIn outreach for B2B sales from Claude: find prospects, review comment and DM drafts in your voice, and run GoExtrovert campaigns. Connects to the hosted GoExtrovert MCP server with OAuth sign-in.",
+  "author": {
+    "name": "GoExtrovert",
+    "url": "https://www.goextrovert.com"
+  },
+  "homepage": "https://www.goextrovert.com/ai-agents/claude-linkedin-connector",
+  "repository": "https://github.com/GoExtrovert/linkedin-mcp-server",
+  "license": "MIT",
+  "keywords": [
+    "linkedin",
+    "linkedin-mcp",
+    "sales",
+    "prospecting",
+    "outreach",
+    "b2b",
+    "crm",
+    "mcp"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://www.goextrovert.com/ai-agents/claude-linkedin-connector",
+  "supportUrl": "https://docs.goextrovert.com",
+  "privacyPolicyUrl": "https://www.goextrovert.com/privacy",
+  "termsOfServiceUrl": "https://www.goextrovert.com/terms",
+  "mcpServers": {
+    "goextrovert": {
+      "type": "http",
+      "url": "https://mcp.goextrovert.com"
+    }
+  }
+}
