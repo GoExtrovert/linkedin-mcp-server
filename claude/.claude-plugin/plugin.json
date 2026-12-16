@@ -1,8 +1,8 @@
 {
   "name": "goextrovert",
   "displayName": "GoExtrovert",
-  "version": "1.0.0",
-  "description": "LinkedIn outreach for B2B sales from Claude: find prospects, review comment and DM drafts in your voice, and run GoExtrovert campaigns. Connects to the hosted GoExtrovert MCP server with OAuth sign-in.",
+  "version": "1.0.1",
+  "description": "Warm LinkedIn outreach for B2B sales from Claude: find prospects, review comment and DM drafts, and manage GoExtrovert campaigns. Business contact data comes from your connected LinkedIn account, public business sources, and B2B data providers under legitimate interest and customer contract. Listed individuals and outreach recipients can opt out or request deletion via privacy@goextrovert.com, and opted-out prospects are immediately skipped or removed from campaigns.",
   "author": {
     "name": "GoExtrovert",
     "url": "https://www.goextrovert.com"

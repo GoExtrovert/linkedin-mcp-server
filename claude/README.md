@@ -22,6 +22,13 @@ After installing, complete the browser OAuth sign-in when prompted by Claude.
 - Monitor buying signals, profile viewers, and campaign performance across workspaces.
 - Manage campaigns, prospect lists, notes, voices, working hours, and daily limits.
 
+## Data sources, legal basis, and opt-outs
+
+- **Data sources:** Business contact and prospect data returned through GoExtrovert comes from the user's connected LinkedIn account, publicly available business profiles and posts, third-party B2B data providers, and prospect lists or notes supplied by the workspace user.
+- **Legal basis:** GoExtrovert processes B2B contact data to perform contracts with business customers and under legitimate interests for B2B sales, prospecting, and relationship management (and consent where required by law).
+- **Opt-out and removal:** Any listed person can request access, correction, opt-out, or deletion of their personal data at any time by emailing `privacy@goextrovert.com`.
+- **Outreach opt-outs:** Claude sends LinkedIn comments or DMs only when explicitly directed by the user. Customers must comply with applicable outreach and privacy laws and honor recipient opt-out requests promptly. When a recipient asks to opt out or not be contacted, users must stop outreach immediately by skipping or canceling queued messages and removing the prospect from campaigns and lists in GoExtrovert (or recipients can request removal directly via `privacy@goextrovert.com`).
+
 ## Requirements
 
 - A [GoExtrovert](https://www.goextrovert.com) account (10-day free trial available).
